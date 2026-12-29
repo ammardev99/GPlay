@@ -4,6 +4,7 @@ import 'games/car_lane_dodger/gcar.dart';
 import 'games/knife_hit/services/audio_service.dart';
 import 'games/knife_hit/services/storage_service.dart';
 import 'games/knife_hit/services/vibration_service.dart';
+import 'games/tic_tac_toe/ttt.dart';
 import 'shell/game_shell.dart';
 
 Future<void> main() async {
@@ -28,6 +29,10 @@ Future<void> main() async {
       GcarStorageService.instance.soundEnabled;
   GcarAudioService.instance.musicEnabled =
       GcarStorageService.instance.musicEnabled;
+  // TTT G
+  await TttStorageService.instance.init();
+  await TttAudioService.instance.init();
+  await TttVibrationService.instance.init();
 
   runApp(const GPlayApp());
 }

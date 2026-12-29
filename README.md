@@ -36,18 +36,18 @@ GPlay is a multi-game development portfolio featuring:
 | 01 | ok Flappy Bird Tap | Arcade | Completed |
 | 02 | ok Dino Run | Endless Runner | Completed |
 | 03 | Tower Builder | Hyper-Casual | Planned |
-| 04 | Knife Hit | Reflex Arcade | Planned |
+| 04 | Knife Hit | Reflex Arcade | Completed |
 | 05 | Color Switch | Reflex Arcade | Planned |
-| 06 | Car Lane Dodger | Racing Arcade | Planned Two way trafic level E/M/H |
-| 07 | Number Merge 2048 | Puzzle | Planned |
-| 08 | Tic Tac Toe | Board Game | Planned |
+| 06 | Car Lane Dodger | Racing Arcade | Completed |
+| 08 | 1Tic Tac Toe | Board Game | Planned |
+| 10 | 2Memory Match | Brain Game | Planned |
+| 07 | 3Number Merge 2048 | Puzzle | Planned |
+| 11 | 3Brick Breaker | Arcade | Planned |
+| 15 | 4Space Shooter | Space Arcade | Planned |
 | 09 | Sudoku Daily | Puzzle | Planned |
-| 10 | Memory Match | Brain Game | Planned |
-| 11 | Brick Breaker | Arcade | Planned |
 | 12 | Fruit Slice | Arcade | Planned |
 | 13 | Helix Jump | Hyper-Casual | Planned |
 | 14 | Maze Escape | Puzzle | Planned |
-| 15 | Space Shooter | Space Arcade | Planned |
 
 ## 📁 Repository Structure
 

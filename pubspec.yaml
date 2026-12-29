@@ -70,6 +70,8 @@ flutter:
     - assets/games/car_lane_dodger/audio/
     - assets/games/car_lane_dodger/images/cars/
     - assets/games/car_lane_dodger/images/ui/
+    - assets/games/tic_tac_toe/
+    - assets/games/tic_tac_toe/audio/
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpeg
 

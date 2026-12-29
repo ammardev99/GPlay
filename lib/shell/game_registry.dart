@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../games/car_lane_dodger/gcar.dart';
 import '../games/knife_hit/game/knife_hit_game.dart';
+import '../games/tic_tac_toe/ttt.dart';
 import 'models/game_info.dart';
 import 'widgets/game_host_screen.dart';
 
@@ -88,7 +89,7 @@ class GameRegistry {
       icon: Icons.directions_car,
       accentColor: const Color(0xFF00B4D8),
       builder: (context) =>
-          GameHostScreen(game: GcarGame (), title: 'Car Lane Dodger'),
+          GameHostScreen(game: GcarGame(), title: 'Car Lane Dodger'),
     ),
     GameInfo(
       id: 'number_merge_2048',
@@ -104,9 +105,11 @@ class GameRegistry {
       title: 'Tic Tac Toe',
       tagline: 'Three in a row',
       category: 'Board Game',
-      status: GameStatus.planned,
+      status: GameStatus.inProgress,
       icon: Icons.grid_3x3,
       accentColor: const Color(0xFFFF7B00),
+      builder: (context) =>
+          GameHostScreen(game: TttGame(), title: 'Tic Tac Toe'),
     ),
     GameInfo(
       id: 'sudoku_daily',
