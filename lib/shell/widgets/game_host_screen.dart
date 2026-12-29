@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import '../../games/car_lane_dodger/gcar.dart';
 import '../../games/knife_hit/services/audio_service.dart';
 import '../../games/memory_match/mmm.dart';
+import '../../games/number_merge_2048/g248.dart';
 import '../../games/tic_tac_toe/ttt.dart';
 
 /// Reusable full-screen host for any [FlameGame].
@@ -25,6 +26,7 @@ class _GameHostScreenState extends State<GameHostScreen> {
     GcarAudioService.instance.stopBgm();
     TttAudioService.instance.stopBgm(); 
     MmmAudioService.instance.stopBgm();
+    G248AudioService.instance.stopBgm(); 
     super.dispose();
   }
 

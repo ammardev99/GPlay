@@ -5,6 +5,7 @@ import 'games/knife_hit/services/audio_service.dart';
 import 'games/knife_hit/services/storage_service.dart';
 import 'games/knife_hit/services/vibration_service.dart';
 import 'games/memory_match/mmm.dart';
+import 'games/number_merge_2048/g248.dart';
 import 'games/tic_tac_toe/ttt.dart';
 import 'shell/game_shell.dart';
 
@@ -38,6 +39,9 @@ Future<void> main() async {
   await MmmStorageService.instance.init();
   await MmmAudioService.instance.init();
   await MmmVibrationService.instance.init();
+//G248
+await G248StorageService.instance.init();
+await G248AudioService.instance.init();
 
   runApp(const GPlayApp());
 }

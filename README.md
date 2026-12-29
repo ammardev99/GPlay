@@ -29,25 +29,35 @@ GPlay is a multi-game development portfolio featuring:
 | Git | Version control |
 | Local Storage | Game progress and settings |
 
-## 🎯 Game Portfolio
+Game Portfolio
 
-| # | Game | Category | Status |
-| --- | --- | --- | --- |
-| 01 | ok Flappy Bird Tap | Arcade | Completed |
-| 02 | ok Dino Run | Endless Runner | Completed |
-| 03 | Tower Builder | Hyper-Casual | Planned |
-| 04 | Knife Hit | Reflex Arcade | Completed |
-| 05 | Color Switch | Reflex Arcade | Planned |
-| 06 | Car Lane Dodger | Racing Arcade | Completed |
-| 08 | 1Tic Tac Toe | Board Game | Planned |
-| 10 | 2Memory Match | Brain Game | Planned |
-| 07 | 3Number Merge 2048 | Puzzle | Planned |
-| 11 | 3Brick Breaker | Arcade | Planned |
-| 15 | 4Space Shooter | Space Arcade | Planned |
-| 09 | Sudoku Daily | Puzzle | Planned |
-| 12 | Fruit Slice | Arcade | Planned |
-| 13 | Helix Jump | Hyper-Casual | Planned |
-| 14 | Maze Escape | Puzzle | Planned |
+## Game Category Status
+
+01 Flappy Bird Tap Arcade Completed
+02 Dino Run Endless Runner Completed
+03 Tower Builder Hyper-Casual Planned
+04 Knife Hit Reflex Arcade Completed
+05 Color Switch Reflex Arcade Planned
+06 Car Lane Dodger Racing Arcade Completed
+07 Number Merge 2048 Puzzle Completed
+08 Tic Tac Toe Board Game Completed
+09 Sudoku Daily Puzzle Planned
+10 Memory Match Brain Game Completed
+11 Brick Breaker Arcade Planned
+12 Fruit Slice Arcade Planned
+13 Helix Jump Hyper-Casual Planned
+14 Maze Escape Puzzle Planned
+15 Space Shooter Space Arcade Planned
+16 Snake Arcade Planned
+17 Whack-a-Mole Reflex Arcade Planned
+18 Timing Bar Reflex Arcade Planned
+19 Hangman Word Game Planned
+20 Simon Says Brain Game Planned
+21 Pong Arcade Planned
+22 Minesweeper Puzzle Planned
+23 Connect Four Board Game Planned
+24 Match-3 Puzzle Planned
+25 Tetris Puzzle Planned
 
 ## 📁 Repository Structure
 

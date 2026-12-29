@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../games/car_lane_dodger/gcar.dart';
 import '../games/knife_hit/game/knife_hit_game.dart';
 import '../games/memory_match/mmm.dart';
+import '../games/number_merge_2048/g248.dart';
 import '../games/tic_tac_toe/ttt.dart';
 import 'models/game_info.dart';
 import 'widgets/game_host_screen.dart';
@@ -97,9 +98,10 @@ class GameRegistry {
       title: '2048',
       tagline: 'Merge the numbers',
       category: 'Puzzle',
-      status: GameStatus.planned,
+      status: GameStatus.inProgress,
       icon: Icons.grid_4x4,
       accentColor: const Color(0xFF9D4EDD),
+      builder: (context) => GameHostScreen(game: G248Game(), title: '2048'),
     ),
     GameInfo(
       id: 'tic_tac_toe',

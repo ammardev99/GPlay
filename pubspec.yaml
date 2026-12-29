@@ -73,6 +73,9 @@ flutter:
     - assets/games/tic_tac_toe/
     - assets/games/tic_tac_toe/audio/
     - assets/games/memory_match/audio/
+    - assets/games/number_merge_2048/
+    - assets/games/number_merge_2048/audio/
+
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpeg
 
