@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../games/car_lane_dodger/gcar.dart';
 import '../games/knife_hit/game/knife_hit_game.dart';
+import '../games/memory_match/mmm.dart';
 import '../games/tic_tac_toe/ttt.dart';
 import 'models/game_info.dart';
 import 'widgets/game_host_screen.dart';
@@ -125,9 +126,11 @@ class GameRegistry {
       title: 'Memory Match',
       tagline: 'Flip & match the pairs',
       category: 'Brain Game',
-      status: GameStatus.planned,
+      status: GameStatus.inProgress,
       icon: Icons.psychology,
       accentColor: const Color(0xFFFF80AB),
+      builder: (context) =>
+          GameHostScreen(game: MmmGame(), title: 'Memory Match'),
     ),
     GameInfo(
       id: 'brick_breaker',
