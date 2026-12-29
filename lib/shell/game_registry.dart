@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../games/car_lane_dodger/gcar.dart';
 import '../games/knife_hit/game/knife_hit_game.dart';
 import 'models/game_info.dart';
 import 'widgets/game_host_screen.dart';
@@ -83,9 +84,11 @@ class GameRegistry {
       title: 'Car Lane Dodger',
       tagline: 'Weave through traffic',
       category: 'Racing Arcade',
-      status: GameStatus.planned,
+      status: GameStatus.inProgress,
       icon: Icons.directions_car,
       accentColor: const Color(0xFF00B4D8),
+      builder: (context) =>
+          GameHostScreen(game: GcarGame (), title: 'Car Lane Dodger'),
     ),
     GameInfo(
       id: 'number_merge_2048',

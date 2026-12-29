@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'games/car_lane_dodger/gcar.dart';
 import 'games/knife_hit/services/audio_service.dart';
 import 'games/knife_hit/services/storage_service.dart';
 import 'games/knife_hit/services/vibration_service.dart';
@@ -17,6 +18,16 @@ Future<void> main() async {
   // Restore user preferences into the audio service.
   AudioService.instance.soundEnabled = StorageService.instance.soundEnabled;
   AudioService.instance.musicEnabled = StorageService.instance.musicEnabled;
+
+  // Caar Game
+  await GcarStorageService.instance.init();
+  await GcarAudioService.instance.init();
+  await GcarVibrationService.instance.init();
+
+  GcarAudioService.instance.soundEnabled =
+      GcarStorageService.instance.soundEnabled;
+  GcarAudioService.instance.musicEnabled =
+      GcarStorageService.instance.musicEnabled;
 
   runApp(const GPlayApp());
 }

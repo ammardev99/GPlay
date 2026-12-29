@@ -38,7 +38,7 @@ GPlay is a multi-game development portfolio featuring:
 | 03 | Tower Builder | Hyper-Casual | Planned |
 | 04 | Knife Hit | Reflex Arcade | Planned |
 | 05 | Color Switch | Reflex Arcade | Planned |
-| 06 | Car Lane Dodger | Racing Arcade | Planned |
+| 06 | Car Lane Dodger | Racing Arcade | Planned Two way trafic level E/M/H |
 | 07 | Number Merge 2048 | Puzzle | Planned |
 | 08 | Tic Tac Toe | Board Game | Planned |
 | 09 | Sudoku Daily | Puzzle | Planned |

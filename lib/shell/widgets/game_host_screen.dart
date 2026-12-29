@@ -1,15 +1,12 @@
 import 'package:flame/game.dart';
 import 'package:flutter/material.dart';
 
+import '../../games/car_lane_dodger/gcar.dart';
 import '../../games/knife_hit/services/audio_service.dart';
 
 /// Reusable full-screen host for any [FlameGame].
 class GameHostScreen extends StatefulWidget {
-  const GameHostScreen({
-    super.key,
-    required this.game,
-    required this.title,
-  });
+  const GameHostScreen({super.key, required this.game, required this.title});
 
   final Game game;
   final String title;
@@ -22,7 +19,8 @@ class _GameHostScreenState extends State<GameHostScreen> {
   @override
   void dispose() {
     widget.game.pauseEngine();
-    AudioService.instance.stopBgm(); // ← stop music when leaving game
+    AudioService.instance.stopBgm();
+    GcarAudioService.instance.stopBgm(); // ← add this line
     super.dispose();
   }
 
